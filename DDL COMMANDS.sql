@@ -1,0 +1,31 @@
+-- CONTEXT 
+CREATE TABLE EMPLOYEE(
+    eid INT, 
+    Ename VARCHAR(100),
+    Address VARCHAR, -- VARCHAR (MAX)
+    phonenumber INT
+);
+
+SHOW TABLES;
+
+DESCRIBE TABLE EMPLOYEE;
+
+CREATE OR REPLACE TABLE EMPLOYEE(
+    Eid INT PRIMARY KEY, 
+    Ename VARCHAR(100) NOT NULL,
+    Address VARCHAR, -- VARCHAR (MAX)
+    phonenumber INT DEFAULT 999
+);
+
+
+INSERT INTO EMPLOYEE 
+VALUES
+(100, 'Muhammad', 'Asfar', 'Pakistan', '484');
+
+
+DROP TABLE EMPLOYEE;
+
+SHOW TABLES;
+
+
+
